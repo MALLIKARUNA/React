@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background-color: red;
+}
+
+.container {
+  color: yellow;
+  background-color: black;
+  padding: 30px;
+  margin: 50px;
+}
